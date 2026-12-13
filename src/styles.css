@@ -72,10 +72,6 @@ ul {
   text-decoration: none;
 }
 
-.name:hover {
-  color: var(--text);
-}
-
 .icon-links {
   display: flex;
   align-items: center;
@@ -94,6 +90,16 @@ ul {
 
 .icon-links a:hover {
   color: var(--link);
+}
+
+.icon-links svg {
+  width: 24px;
+  height: 24px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
 }
 
 /* Intro */
